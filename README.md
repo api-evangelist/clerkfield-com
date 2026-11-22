@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clerkfield is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://clerkfield.com
+Clerkfield provides business verification and UCC lien search APIs for MCA funders, allowing underwriting systems to confirm a business is registered and active across 49 U.S. states and D.C., and to search UCC filings in 32 states. The platform offers sandbox mode, detailed source and date information for each record, and pricing plans for volume usage. It serves merchants and funders needing reliable official state records via a RESTful API.
+
+**Areas:** business verification · UCC lien search · MCA funding · API · compliance · underwriting · state records
+
+## Clerkfield on APIs.io
+
+Everything profiled for Clerkfield is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clerkfield-com/](https://apis.io/providers/clerkfield-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Clerkfield Account API](https://apis.io/apis/clerkfield-com/clerkfield-com-account-api/) — The Account API from Clerkfield — 1 operation(s) for account.
+- [Clerkfield Business verification API](https://apis.io/apis/clerkfield-com/clerkfield-com-business-verification-api/) — The Business verification API from Clerkfield — 2 operation(s) for business verification.
+- [Clerkfield Coverage API](https://apis.io/apis/clerkfield-com/clerkfield-com-coverage-api/) — The Coverage API from Clerkfield — 1 operation(s) for coverage.
+- [Clerkfield UCC liens API](https://apis.io/apis/clerkfield-com/clerkfield-com-ucc-liens-api/) — The UCC liens API from Clerkfield — 3 operation(s) for ucc liens.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Clerkfield Agentic Access](https://apis.io/agentic-access/clerkfield-com/clerkfield-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BusinessRecord](https://apis.io/schemas/clerkfield-com/clerkfield-com-business-record/)
+- [CheckResult](https://apis.io/schemas/clerkfield-com/clerkfield-com-check-result/)
+- [LenderSearchResult](https://apis.io/schemas/clerkfield-com/clerkfield-com-lender-search-result/)
+- [LienFiling](https://apis.io/schemas/clerkfield-com/clerkfield-com-lien-filing/)
+- [LienSearchResult](https://apis.io/schemas/clerkfield-com/clerkfield-com-lien-search-result/)
+- [StateCoverage](https://apis.io/schemas/clerkfield-com/clerkfield-com-state-coverage/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clerkfield Com Context](https://apis.io/jsonld/clerkfield-com/clerkfield-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clerkfield API Rules](https://apis.io/rules/clerkfield-com/clerkfield-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clerkfield Authentication](https://apis.io/security/clerkfield-com/clerkfield-com-authentication/)
+- [Clerkfield Domain Security](https://apis.io/security/clerkfield-com/clerkfield-com-domain-security/)
+- [Clerkfield Trust Center](https://apis.io/security/clerkfield-com/clerkfield-com-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Clerkfield Plans Pricing](https://apis.io/plans/clerkfield-com/clerkfield-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://clerkfield.com)
+- [Documentation](https://clerkfield.com/openapi.json)
+- [API reference](https://clerkfield.com/openapi.json)
+- [Pricing](https://clerkfield.com/pricing)
+- [Support](https://clerkfield.com/contact)
+- [Blog](https://clerkfield.com/press)
+- [Security](https://clerkfield.com/security)
+- [Terms of service](https://clerkfield.com/terms)
+- [Privacy policy](https://clerkfield.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 52.5** — developing · rubric 0.28.0 · scored 2026-11-22
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 61.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 47.2 |
+
+**Agent readiness 41.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 26.3** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clerkfield-com/](https://apis.io/providers/clerkfield-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clerkfield: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/clerkfield-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
