@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clerkfield provides business verification and UCC lien search APIs for MCA funders, allowing underwriting systems to confirm a business is registered and active across 49 U.S. states and D.C., and to search UCC filings in 32 states. The platform offers sandbox mode, detailed source and date information for each record, and pricing plans for volume usage. It serves merchants and funders needing reliable official state records via a RESTful API.
+Clerkfield offers a RESTful API platform that provides business verification and UCC lien search capabilities tailored for merchant cash advance (MCA) funders and small‑business lenders. The service accesses official state records across all 50 U.S. states and the District of Columbia, delivering up‑to‑date registration status, lien filings, and detailed source information. Features include a sandbox environment for testing, tiered pricing plans for volume usage, and comprehensive documentation to support integration into underwriting workflows.
 
 **Areas:** Business Verification · UCC lien search · MCA funding · Compliance · Underwriting · State Records
 
