@@ -66,7 +66,7 @@
 
 Clerkfield provides business verification and UCC lien search APIs for MCA funders, allowing underwriting systems to confirm a business is registered and active across 49 U.S. states and D.C., and to search UCC filings in 32 states. The platform offers sandbox mode, detailed source and date information for each record, and pricing plans for volume usage. It serves merchants and funders needing reliable official state records via a RESTful API.
 
-**Areas:** business verification · UCC lien search · MCA funding · API · compliance · underwriting · state records
+**Areas:** Business Verification · UCC lien search · MCA funding · Compliance · Underwriting · State Records
 
 ## Clerkfield on APIs.io
 
@@ -89,10 +89,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Clerkfield Agentic Access](https://apis.io/agentic-access/clerkfield-com/clerkfield-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/clerkfield-com/clerkfield-com-account/)
 - [BusinessRecord](https://apis.io/schemas/clerkfield-com/clerkfield-com-business-record/)
 - [CheckResult](https://apis.io/schemas/clerkfield-com/clerkfield-com-check-result/)
 - [LenderSearchResult](https://apis.io/schemas/clerkfield-com/clerkfield-com-lender-search-result/)
@@ -134,6 +135,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://clerkfield.com/openapi.json)
 - [API reference](https://clerkfield.com/openapi.json)
 - [Pricing](https://clerkfield.com/pricing)
+- [Sign up](https://clerkfield.com/registered-agent-lookup)
 - [Support](https://clerkfield.com/contact)
 - [Blog](https://clerkfield.com/press)
 - [Security](https://clerkfield.com/security)
@@ -142,36 +144,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.5** — developing · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 49.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 61.4 |
-| Contract governance | 79.1 |
+| Discoverability | 71.7 |
+| Contract quality | 72.1 |
+| Contract governance | 22.0 |
 | Operational transparency | 9.5 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 47.2 |
+| Access clarity | 48.9 |
 
-**Agent readiness 41.7** — agent-ready (gated down from agent-native)
+**Agent readiness 46.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
@@ -179,6 +181,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.3** — Insurance
 
